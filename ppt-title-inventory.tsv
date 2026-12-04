@@ -1,0 +1,252 @@
+﻿1	ch1	oj	微实例：圆面积
+2	ch1	oj	微实例：斐波那契数列
+3	ch1	lib	datetime.now
+4	ch1	lib	datetime 属性 year/month/day
+5	ch1	lib	datetime.strftime
+6	ch2	oj	实例1：温度转换（标志在末尾）
+7	ch2	lib	keyword：kwlist 与 35 个保留字
+8	ch2	lib	eval：求值表达式
+9	ch2	lib	eval(input()) 组合
+10	ch2	oj	format：千分位与精度
+11	ch2	lib	三种库引用：import / as / from
+12	ch2	lib	turtle.setup
+13	ch2	lib	turtle.penup / pendown
+14	ch2	lib	turtle.pensize / width
+15	ch2	lib	turtle.pencolor
+16	ch2	lib	turtle.colormode
+17	ch2	lib	turtle.forward / fd
+18	ch2	lib	turtle.backward / bk
+19	ch2	lib	turtle.circle
+20	ch2	lib	turtle.setheading / seth
+21	ch2	lib	turtle.left / right
+22	ch2	lib	turtle.goto
+23	ch2	lib	turtle.dot
+24	ch2	lib	turtle.speed
+25	ch2	lib	turtle.hideturtle
+26	ch2	lib	turtle.tracer
+27	ch2	lib	turtle.begin_fill / end_fill / color
+28	ch2	lib	turtle.shape
+29	ch2	lib	turtle.write
+30	ch2	lib	turtle.done
+31	ch2	lib	turtle 微实例：正方形
+32	ch2	lib	实例2：蟒蛇绘制要点
+33	ch3	oj	数字函数：divmod 与 round
+34	ch3	lib	内置 abs / pow / round / max / min
+35	ch3	oj	实例3：天天向上（每日±因子）
+36	ch3	oj	实例3：工作日努力、休息日退步
+37	ch3	oj	实例3：工作日模式追赶 1% 所需努力
+38	ch3	lib	math.e
+39	ch3	lib	math.inf 与 -math.inf
+40	ch3	lib	math.nan
+41	ch3	lib	math.pi
+42	ch3	lib	math.acos
+43	ch3	lib	math.asin
+44	ch3	lib	math.atan
+45	ch3	lib	math.atan2
+46	ch3	lib	math.ceil
+47	ch3	lib	math.copysign
+48	ch3	lib	math.cos
+49	ch3	lib	math.cosh
+50	ch3	lib	math.degrees
+51	ch3	lib	math.erf
+52	ch3	lib	math.erfc
+53	ch3	lib	math.exp
+54	ch3	lib	math.fabs
+55	ch3	lib	math.factorial
+56	ch3	lib	math.floor
+57	ch3	lib	math.fmod
+58	ch3	lib	math.fsum
+59	ch3	lib	math.gamma
+60	ch3	lib	math.gcd
+61	ch3	lib	math.hypot
+62	ch3	lib	math.isclose
+63	ch3	lib	math.isfinite
+64	ch3	lib	math.isinf
+65	ch3	lib	math.isnan
+66	ch3	lib	math.lgamma
+67	ch3	lib	math.log
+68	ch3	lib	math.log10
+69	ch3	lib	math.log1p
+70	ch3	lib	math.log2
+71	ch3	lib	math.modf
+72	ch3	lib	math.pow
+73	ch3	lib	math.radians
+74	ch3	lib	math.sin
+75	ch3	lib	math.sinh
+76	ch3	lib	math.sqrt
+77	ch3	lib	math.tan
+78	ch3	lib	math.tanh
+79	ch3	lib	math.trunc
+80	ch3	lib	chr / ord
+81	ch3	lib	hex / oct
+82	ch3	oj	字符串切片：获取星期
+83	ch3	oj	字符串：strip 按字符集合删除
+84	ch3	oj	format 填充对齐
+85	ch3	lib	string.punctuation
+86	ch3	lib	实例4：文本进度条（核心写法）
+87	ch3	lib	time.ctime
+88	ch3	lib	time.gmtime
+89	ch3	lib	time.perf_counter
+90	ch3	lib	time.sleep
+91	ch3	lib	time.strftime
+92	ch3	lib	time.strptime
+93	ch3	lib	time.time
+94	ch4	oj	异常：整数平方
+95	ch4	oj	实例5：计算 BMI 数值
+96	ch4	oj	实例5：国内 BMI 分类
+97	ch4	oj	循环：continue 跳过字母
+98	ch4	oj	循环 else：正常退出
+99	ch4	oj	实例6：公式法求圆周率
+100	ch4	oj	实例6：蒙特卡罗求圆周率（固定种子）
+101	ch4	lib	np.random.normal
+102	ch4	lib	np.random.rand
+103	ch4	lib	np.random.randint
+104	ch4	lib	np.random.random
+105	ch4	lib	random.choice
+106	ch4	lib	random.getrandbits
+107	ch4	lib	random.randint
+108	ch4	lib	random.random
+109	ch4	lib	random.randrange
+110	ch4	lib	random.seed
+111	ch4	lib	random.shuffle
+112	ch4	lib	random.uniform
+113	ch5	oj	递归：阶乘
+114	ch5	oj	递归：字符串反转
+115	ch5	oj	递归：汉诺塔移动次数
+116	ch5	lib	lambda 与 sorted(key=…)
+117	ch5	lib	实例7：七段数码管（单数字骨架）
+118	ch5	lib	实例8：科赫曲线 / 雪花
+119	ch5	lib	PyInstaller：常用参数一览
+120	ch5	lib	PyInstaller：-F/--onefile
+121	ch6	oj	集合：交并差
+122	ch6	oj	实例9：平均值与中位数
+123	ch6	oj	字典：计数模式 get
+124	ch6	oj	实例10：英文词频（简化）
+125	ch6	lib	jieba.add_word
+126	ch6	lib	jieba.lcut 精确模式
+127	ch6	lib	jieba.lcut 全模式
+128	ch6	lib	jieba.lcut_for_search
+129	ch6	lib	jieba.posseg.lcut 词性标注
+130	ch7	lib	for line in 文件
+131	ch7	lib	open：'a' 追加写
+132	ch7	lib	open：'r' 只读
+133	ch7	lib	open：'w' 覆盖写
+134	ch7	lib	open：'x' 创建写
+135	ch7	lib	文件.read
+136	ch7	lib	文件.readline
+137	ch7	lib	文件.readlines
+138	ch7	lib	文件.seek(0)
+139	ch7	lib	with open 上下文管理
+140	ch7	lib	write / writelines
+141	ch7	oj	一维数据：逗号拼接
+142	ch7	oj	二维数据：CSV 一行拆分
+143	ch7	lib	实例12：自动轨迹（解析一行）
+144	ch7	oj	实例12：轨迹数据行解析
+145	ch7	lib	WordCloud：generate / to_file
+146	ch7	lib	实例11：中文词云流水线
+147	ch7	lib	WordCloud：常用参数
+148	ch8	oj	列表推导：奇数
+149	ch8	lib	字典推导（第8章紧凑写法）
+150	ch8	lib	map + lambda（第8章）
+151	ch8	lib	import this（Python 之禅）
+152	ch8	oj	实例13：一局结束条件 gameOver
+153	ch8	lib	pip 常用命令
+154	ch8	lib	实例14：os.system 批量 pip 安装
+155	ch11	lib	np.arange + reshape(-1,…)
+156	ch11	lib	np.array
+157	ch11	lib	np.array 二维
+158	ch11	lib	astype
+159	ch11	lib	numpy 属性 ndim/size/shape/dtype
+160	ch11	lib	布尔索引
+161	ch11	lib	广播规则示例
+162	ch11	lib	np.dot
+163	ch11	lib	花式索引
+164	ch11	lib	flatten(order='F')
+165	ch11	lib	np.gradient / clip（手绘风格零件）
+166	ch11	lib	实例13：图片手绘风格骨架
+167	ch11	lib	np.linspace
+168	ch11	lib	nan / inf 与 isnan/isinf
+169	ch11	lib	多维切片 a[1:3,1:3]
+170	ch11	lib	sort 与 axis
+171	ch11	lib	sum / max 与 axis
+172	ch11	lib	数组.T 转置
+173	ch11	lib	np.sqrt / sin / cos
+174	ch11	lib	view 与共享内存
+175	ch11	lib	np.where
+176	ch11	lib	np.zeros
+177	ch11	lib	pd.Series 由 numpy 创建
+178	ch11	lib	DataFrame/Series.astype
+179	ch11	lib	布尔/多条件筛选
+180	ch11	lib	缺失值：isna / dropna / fillna
+181	ch11	lib	pd.concat 追加行
+182	ch11	lib	pd.date_range
+183	ch11	lib	DataFrame 由列字典创建
+184	ch11	lib	DataFrame 由二维列表创建
+185	ch11	lib	DataFrame.drop
+186	ch11	lib	重复值：duplicated / drop_duplicates
+187	ch11	lib	to_excel / read_excel
+188	ch11	lib	groupby 聚合
+189	ch11	lib	iloc 按位置选择
+190	ch11	lib	loc 按标签选择
+191	ch11	lib	merge 内连接
+192	ch11	lib	merge 左/右/外连接
+193	ch11	lib	quantile 异常值
+194	ch11	lib	resample 重采样
+195	ch11	lib	rolling 移动窗口
+196	ch11	lib	Series 标签/位置访问
+197	ch11	lib	pd.Series 由列表创建
+198	ch11	lib	Series 增改删与对齐运算
+199	ch11	lib	sort_values
+200	ch11	lib	to_csv / read_csv
+201	ch11	lib	groupby.transform
+202	ch11	lib	plt.axes
+203	ch11	lib	plt.bar 柱状图
+204	ch11	lib	plt.barh 条形图
+205	ch11	lib	plt.boxplot 箱型图
+206	ch11	lib	contour / step / stem（课件表）
+207	ch11	lib	plt.figure
+208	ch11	lib	plt.hist 直方图
+209	ch11	lib	imshow / matshow
+210	ch11	lib	legend / show
+211	ch11	lib	plt.pie 饼图
+212	ch11	lib	plt.plot 折线
+213	ch11	lib	matplotlib 中文 rcParams
+214	ch11	lib	plt.scatter 散点
+215	ch11	lib	plt.subplot
+216	ch11	lib	subplot(polar=True)
+217	ch11	lib	subplots_adjust
+218	ch11	lib	Image 属性 mode/width/height
+219	ch11	lib	Image.blend
+220	ch11	lib	Image.convert
+221	ch11	lib	ImageDraw.arc
+222	ch11	lib	ImageDraw.chord
+223	ch11	lib	ImageDraw.ellipse
+224	ch11	lib	ImageDraw.line
+225	ch11	lib	ImageDraw.pieslice
+226	ch11	lib	ImageDraw.polygon
+227	ch11	lib	ImageDraw.rectangle
+228	ch11	lib	ImageDraw.text + ImageFont.truetype
+229	ch11	lib	ImageEnhance.Brightness
+230	ch11	lib	ImageEnhance.Color
+231	ch11	lib	ImageEnhance.Contrast
+232	ch11	lib	ImageEnhance.Sharpness
+233	ch11	lib	ImageFilter.BLUR
+234	ch11	lib	ImageFilter.CONTOUR
+235	ch11	lib	ImageFilter.DETAIL
+236	ch11	lib	ImageFilter.EDGE_ENHANCE
+237	ch11	lib	ImageFilter.EDGE_ENHANCE_MORE
+238	ch11	lib	ImageFilter.EMBOSS
+239	ch11	lib	ImageFilter.FIND_EDGES
+240	ch11	lib	ImageFilter.SHARPEN
+241	ch11	lib	ImageFilter.SMOOTH
+242	ch11	lib	ImageFilter.SMOOTH_MORE
+243	ch11	lib	Image.fromarray
+244	ch11	lib	GIF：tell / seek
+245	ch11	lib	Image.new
+246	ch11	lib	Image.open / save / show
+247	ch11	lib	Image.point
+248	ch11	lib	Image.resize
+249	ch11	lib	Image.rotate
+250	ch11	lib	split / merge 通道交换
+251	ch11	lib	Image.thumbnail
+252	ch11	lib	os.path.getsize（图像压缩比例）

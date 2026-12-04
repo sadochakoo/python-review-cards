@@ -1,0 +1,3 @@
+# 仅在 Windows 上打包时需要（scripts\build_windows.bat 会自动安装）
+-r requirements.txt
+pyinstaller>=6.0

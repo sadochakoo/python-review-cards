@@ -1,0 +1,15 @@
+.venv/
+venv/
+runtime/venv/
+runtime/card-user-data.json
+runtime/notes-images/
+runtime/python-choice.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+*.spec
+.DS_Store
+_tmp_*.py
+_tmp_*.json

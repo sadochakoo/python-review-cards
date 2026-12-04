@@ -1,0 +1,16 @@
+# 用户代码运行环境（sidecar venv）的课程常用库。
+# 保持精简；只覆盖课件会出现的第三方库。标准库（datetime / turtle / math 等）无需安装。
+#
+# 创建 / 刷新（Windows）：
+#   scripts\setup_runtime.bat
+# 或：
+#   python main.py --setup-runtime
+#
+# 安装时请加 --no-cache-dir，少占 C 盘。
+
+numpy>=1.26,<3
+pandas>=2.0,<3
+matplotlib>=3.8,<4
+pillow>=10,<12
+jieba
+wordcloud
